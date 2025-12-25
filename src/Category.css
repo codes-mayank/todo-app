@@ -1,0 +1,10 @@
+.box{
+    height: 100px;
+    width: 200px;
+    
+    border-radius: 13px;
+    color:grey;
+}
+h3 p{
+    font-weight: bold;
+}

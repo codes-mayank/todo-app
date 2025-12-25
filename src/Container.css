@@ -1,0 +1,86 @@
+.container{
+    height: 650px;
+    width: 450px;
+    background-color: white;
+    border-radius: 10px;
+    margin: auto;
+    margin-top: 80px;
+    
+    padding-top: 30px;
+}
+.items{
+    display: grid;
+    grid-template-columns: 200px 200px;
+    grid-template-rows: 100px 100px;
+    gap: 5px;
+    justify-content: center;
+}
+input{
+    font-size: 30px;
+    width: 200px;
+    margin-left: 0px;
+    border-radius: 5px;
+}
+select{
+    font-size: 16px;
+    width: 100px;
+}
+button{
+    font-size: 20px;
+    border-radius: 5px;
+    border: none;
+    color: white;
+}
+.title {
+    font-size: 20px;
+    margin-left: -25px;
+
+}
+.taskbox{
+    display: flex;
+    gap: 10px;
+    margin-left: -62px;
+    margin-top: 10px;
+    
+}
+.task-checkbox{
+    font-size: 20px;
+    height: 20px;
+}
+.list{
+    display: flex;
+    gap: 5px;
+    margin-left: 24px;
+}
+.list input{
+    font-size: 16px;
+    padding-left: 10px;
+}
+.list button{
+    width: 92px;
+    background-color: lightgreen;
+}
+.heading{
+    margin-bottom: 28px;
+}
+hr{
+    width: 90%;
+    margin: auto;
+    margin-top: -25px;
+}
+.deleteButton{
+    background-color: tomato;
+    width: 80px;
+}
+.editButton{
+    width: 65px;
+    background-color: mediumaquamarine;
+}
+.shell{
+    height: 270px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.shell::-webkit-scrollbar{
+    display: none;
+}
